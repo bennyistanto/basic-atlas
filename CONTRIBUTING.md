@@ -23,17 +23,18 @@ the site in your browser and reloads it as you save.
 
 - Start a new chapter with `python tools/new_chapter.py NN name "Title"` (`--lang id` for Indonesian,
   `--qmd` for a page without code). It is added to `tutorial.yml`; edit its `summary` there.
-- Follow the shape and house style in Chapter 2, "Writing a chapter": front matter with `glance`,
-  learning objectives, numbered sections, "Look before moving on" after outputs, a checkpoint at the
-  end, troubleshooting, what comes next.
+- Follow the shape of the existing chapters (Chapter 13 is a typical one): front matter with `glance`,
+  learning objectives, "Before running", numbered sections, "Look before moving on" after a result, the mistake of
+  the chapter, a checkpoint at the end, troubleshooting, what comes next.
 - **Use plain titles.** The titles of the tutorial, chapters, sections, maps and charts name the subject or the
   method: "Landform classification", not "Shapes of the land". No poetic titles, metaphors or wordplay. File names
   follow the title.
-- **Measure it or cite it.** Every number and fact comes from a cell output in the same chapter or
-  from a row of `ledger.md`, cited in the text as "ledger L1". Add the row first, then the sentence.
-- Give every figure alternative text: a `#| fig-alt: "..."` line at the top of the cell that draws it.
-- Before you commit a notebook, restart the kernel and run all cells, so the saved outputs are complete
-  and in order. Keep data out of the repository, apart from small files in `sample-data/`.
+- **Measure it or cite it.** Every number and fact comes from a row of `ledger.md`, cited in the text as
+  "ledger L1". A measured row names its script, usually `qgis/check_chNN.py`. Add the row first, then the sentence.
+- Screenshots are taken by script in a clean QGIS profile: `python qgis/shoot.py chNN` runs `qgis/shots_chNN.py`,
+  then `python figures/annotate.py chNN` writes `en/images/` and `id/images/`. Give every figure alternative text
+  (`fig-alt`).
+- Keep data out of the repository, apart from the small files in `sample-data/` and the scripts that made them.
 
 ## Correct or extend the translation
 

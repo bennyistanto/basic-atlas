@@ -24,17 +24,19 @@ membuka situs di peramban dan memuatnya ulang setiap kali Anda menyimpan file.
 - Mulai bab baru dengan `python tools/new_chapter.py NN nama "Judul" --lang id` (tanpa `--lang id` untuk
   bahasa Inggris, `--qmd` untuk halaman tanpa kode). Bab itu ditambahkan ke `tutorial.yml`; sunting
   `summary`-nya di sana.
-- Ikuti susunan dan gaya penulisan di Bab 2, "Writing a chapter": front matter dengan `glance`, tujuan
-  pembelajaran, bagian bernomor, "Lihat dulu sebelum lanjut" setelah keluaran, checkpoint di akhir,
-  pemecahan masalah, dan bagian selanjutnya.
+- Ikuti susunan bab-bab yang sudah ada (Bab 13 adalah contoh yang khas): front matter dengan `glance`, tujuan
+  pembelajaran, "Sebelum menjalankan", bagian bernomor, "Lihat dulu sebelum lanjut" setelah sebuah hasil, kesalahan
+  dalam bab itu, checkpoint di akhir, pemecahan masalah, dan bagian selanjutnya.
 - **Pakai judul yang lugas.** Judul tutorial, bab, bagian, peta, dan grafik menyebutkan topik atau metodenya:
   "Klasifikasi bentuk lahan", bukan "Wajah-wajah bumi". Jangan memakai judul puitis, metafora, atau permainan kata.
   Nama file mengikuti judulnya.
-- **Ukur atau kutip.** Setiap angka dan fakta berasal dari keluaran sel di bab yang sama atau dari baris
-  `ledger.md`, dirujuk dalam teks sebagai "ledger L1". Tambahkan barisnya dulu, baru kalimatnya.
-- Beri setiap gambar teks alternatif: baris `#| fig-alt: "..."` di awal sel yang menggambarnya.
-- Sebelum melakukan commit notebook, mulai ulang kernel dan jalankan semua sel, agar keluaran yang
-  tersimpan lengkap dan berurutan. Jangan masukkan data ke repositori, kecuali file kecil di `sample-data/`.
+- **Ukur atau kutip.** Setiap angka dan fakta berasal dari satu baris `ledger.md`, dirujuk dalam teks sebagai
+  "ledger L1". Baris hasil pengukuran menyebutkan skripnya, biasanya `qgis/check_chNN.py`. Tambahkan barisnya dulu,
+  baru kalimatnya.
+- Tangkapan layar diambil dengan skrip dalam profil QGIS yang bersih: `python qgis/shoot.py chNN` menjalankan
+  `qgis/shots_chNN.py`, lalu `python figures/annotate.py chNN` menulis `en/images/` dan `id/images/`. Beri setiap
+  gambar teks alternatif (`fig-alt`).
+- Jangan masukkan data ke repositori, kecuali file kecil di `sample-data/` dan skrip yang membuatnya.
 
 ## Memperbaiki atau melengkapi terjemahan
 
