@@ -9,8 +9,8 @@ Untuk perubahan yang lebih besar, buka issue terlebih dahulu agar pekerjaan yang
 ## Persiapan
 
 ```bash
-git clone https://github.com/osgeoid/tutorial-template.git
-cd tutorial-template
+git clone https://github.com/osgeoid/basic-atlas.git
+cd basic-atlas
 conda env create -f environment.yml
 conda activate tutorial
 python tools/site.py preview
@@ -36,18 +36,23 @@ membuka situs di peramban dan memuatnya ulang setiap kali Anda menyimpan file.
 - Sebelum melakukan commit notebook, mulai ulang kernel dan jalankan semua sel, agar keluaran yang
   tersimpan lengkap dan berurutan. Jangan masukkan data ke repositori, kecuali file kecil di `sample-data/`.
 
-## Menerjemahkan sebuah bab
+## Memperbaiki atau melengkapi terjemahan
 
-1. `python tools/translations.py` menampilkan setiap bab, bahasa sumbernya, dan status terjemahannya:
-   current (mutakhir), stale (usang), unstamped (belum di-stamp), atau missing (belum ada).
-2. Untuk memulai terjemahan yang belum ada: `python tools/translations.py start id/NN-nama`. Perintah ini
-   menyalin bab sumber sebagai titik awal.
-3. Terjemahkan teks dan komentar yang menjelaskan suatu langkah; biarkan kode, angka, nama file, dan
-   perintah apa adanya. Tambahkan judul dalam bahasa lainnya ke `tutorial.yml`.
-4. Setelah selesai, catat versi sumber yang Anda terjemahkan: `python tools/translations.py stamp id/NN-nama`.
+Bab berbahasa Indonesia di `id/` dibuat oleh skrip, jadi jangan menyuntingnya langsung. Teksnya ada di
+`i18n/id/chNN.yml`, di samping teks Inggrisnya di `i18n/en/chNN.yml`; istilah yang disepakati dan aturan penulisan
+angka ada di [`i18n/glossary.md`](i18n/glossary.md).
 
-Untuk memutakhirkan terjemahan yang usang, bandingkan sumber dengan versi sebelumnya (`git log -p` pada file
-sumber menampilkan perubahannya; mulai dari perubahan setelah stamp terakhir), perbarui terjemahannya, lalu stamp kembali.
+1. Ubah teks bahasa Indonesia di `i18n/id/chNN.yml`.
+2. `python tools/i18n.py build NN` menulis bab `id/NN-nama.qmd`.
+3. `python tools/translations.py` menunjukkan apakah setiap terjemahan sudah mutakhir.
+
+Jika teks bahasa Inggris berubah, build berhenti dan menyebutkan bagian yang perlu diterjemahkan ulang. Rinciannya:
+[`i18n/README.md`](i18n/README.md).
+
+Bab baru yang belum diterjemahkan dapat dimulai dengan `python tools/translations.py start id/NN-nama`, yang menyalin
+teks bahasa Inggrisnya, lalu diterjemahkan di tempat, dicatat dengan `python tools/translations.py stamp id/NN-nama`,
+dan dipindahkan ke `i18n/` dengan `python tools/i18n.py export NN`. Tambahkan judul dan ringkasan bahasa Indonesianya ke
+`tutorial.yml`.
 
 ## Sebelum membuka pull request
 

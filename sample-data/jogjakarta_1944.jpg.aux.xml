@@ -1,0 +1,84 @@
+<PAMDataset>
+  <Metadata>
+    <MDI key="EXIF_BitsPerSample">8 8 8</MDI>
+    <MDI key="EXIF_ColorSpace">65535</MDI>
+    <MDI key="EXIF_Compression">1</MDI>
+    <MDI key="EXIF_DateTime">2014:02:11 14:45:42</MDI>
+    <MDI key="EXIF_ExifVersion">0221</MDI>
+    <MDI key="EXIF_Make">i2s Digibook Scanner</MDI>
+    <MDI key="EXIF_Model">Suprascan A0 10000 RGB</MDI>
+    <MDI key="EXIF_Orientation">1</MDI>
+    <MDI key="EXIF_PhotometricInterpretation">2</MDI>
+    <MDI key="EXIF_PixelXDimension">3738</MDI>
+    <MDI key="EXIF_PixelYDimension">4557</MDI>
+    <MDI key="EXIF_PlanarConfiguration">1</MDI>
+    <MDI key="EXIF_ResolutionUnit">2</MDI>
+    <MDI key="EXIF_SamplesPerPixel">3</MDI>
+    <MDI key="EXIF_Software">Adobe Photoshop CS5 Macintosh</MDI>
+    <MDI key="EXIF_XResolution">(300)</MDI>
+    <MDI key="EXIF_YResolution">(300)</MDI>
+  </Metadata>
+  <Metadata domain="IMAGE_STRUCTURE">
+    <MDI key="SOURCE_COLOR_SPACE">YCbCr</MDI>
+    <MDI key="INTERLEAVE">PIXEL</MDI>
+    <MDI key="COMPRESSION">JPEG</MDI>
+  </Metadata>
+  <Metadata domain="xml:XMP" format="xml">
+    <?xpacket begin="&#xFEFF;" id="W5M0MpCehiHzreSzNTczkc9d"?>
+    <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        ">
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+        <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#" xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmp:CreatorTool="Adobe Photoshop CS5 Macintosh" xmp:ModifyDate="2014-02-11T14:45:42-06:00" xmp:CreateDate="2013-12-19T16:31:45-06:00" xmp:MetadataDate="2014-02-11T14:45:42-06:00" dc:format="image/jpeg" xmpMM:InstanceID="xmp.iid:59E2006309206811AAC4C2C2ED514FED" xmpMM:DocumentID="xmp.did:750B4956AB69E311AF9EBB835E9E2858" xmpMM:OriginalDocumentID="xmp.did:750B4956AB69E311AF9EBB835E9E2858" crs:AlreadyApplied="True" photoshop:LegacyIPTCDigest="CDCFFA7DA8C7BE09057076AEAF05C34E" photoshop:ColorMode="3">
+          <xmpMM:History>
+            <rdf:Seq>
+              <rdf:li stEvt:action="created" stEvt:instanceID="xmp.iid:750B4956AB69E311AF9EBB835E9E2858" stEvt:when="2013-12-19T16:31:45-06:00" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)" />
+              <rdf:li stEvt:action="converted" stEvt:parameters="from image/tiff to image/jpeg" />
+              <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:760B4956AB69E311AF9EBB835E9E2858" stEvt:when="2013-12-20T13:17:26-06:00" stEvt:softwareAgent="Adobe Photoshop CS6 (Windows)" stEvt:changed="/" />
+              <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:985F106985226811A91D8D914C74AE0E" stEvt:when="2014-02-06T16:02:39-06:00" stEvt:softwareAgent="Adobe Photoshop CS5 Macintosh" stEvt:changed="/" />
+              <rdf:li stEvt:action="saved" stEvt:instanceID="xmp.iid:59E2006309206811AAC4C2C2ED514FED" stEvt:when="2014-02-11T14:45:42-06:00" stEvt:softwareAgent="Adobe Photoshop CS5 Macintosh" stEvt:changed="/" />
+            </rdf:Seq>
+          </xmpMM:History>
+        </rdf:Description>
+      </rdf:RDF>
+    </x:xmpmeta>
+    <?xpacket end="w"?>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">194.92666984733</MDI>
+      <MDI key="STATISTICS_STDDEV">45.420213731738</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+    <Metadata domain="IMAGE_STRUCTURE">
+      <MDI key="COMPRESSION">JPEG</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">192.06488549618</MDI>
+      <MDI key="STATISTICS_STDDEV">44.070656832967</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+    <Metadata domain="IMAGE_STRUCTURE">
+      <MDI key="COMPRESSION">JPEG</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">255</MDI>
+      <MDI key="STATISTICS_MEAN">185.67824427481</MDI>
+      <MDI key="STATISTICS_STDDEV">46.897689968679</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+    <Metadata domain="IMAGE_STRUCTURE">
+      <MDI key="COMPRESSION">JPEG</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

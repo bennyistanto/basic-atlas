@@ -1,0 +1,15 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    folder
+ok    join_population
+ok    joins_page
+ok    table_07_desa_joined
+ok    delimited_dialog
+ok    delimited_picture
+ok    load_bps
+ok    table_07_bps_detected
+ok    join_bps_wrong
+ok    table_07_kec_wrong
+ok    fix_bps
+ok    table_07_kec_fixed
+ok    write_notes

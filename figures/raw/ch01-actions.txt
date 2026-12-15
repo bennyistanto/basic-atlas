@@ -1,0 +1,361 @@
+ActionMeshSelectByExpression | Select Mesh Elements by Expression | 
+ActionMeshSelectByPolygon | Select Mesh Elements by Polygon | 
+Add Model to Toolbox… | Add Model to Toolbox… | 
+Add Script to Toolbox… | Add Script to Toolbox… | 
+Area | Area | 
+Area | Area | 
+Centroid | Centroid | 
+Centroid | Centroid | 
+Create New Model… | Create New Model… | 
+Create New Script from Template… | Create New Script from Template… | 
+Create New Script… | Create New Script… | 
+EnableSnappingAction | Toggle Snapping | S
+EnableSnappingAction | Toggle Snapping | S
+EnableTracingAction | Enable Tracing | T
+EnableTracingAction | Enable Tracing | T
+IntersectionSnappingAction | Snapping on Intersection | 
+IntersectionSnappingAction | Snapping on Intersection | 
+Line Endpoints | Line Endpoints | 
+Line Endpoints | Line Endpoints | 
+Middle of Segments | Middle of Segments | 
+Middle of Segments | Middle of Segments | 
+Open Existing Model… | Open Existing Model… | 
+Open Existing Script… | Open Existing Script… | 
+Segment | Segment | 
+Segment | Segment | 
+SelfSnappingAction | Self-snapping | 
+SelfSnappingAction | Self-snapping | 
+TopologicalEditingAction | Topological Editing | 
+TopologicalEditingAction | Topological Editing | 
+Vertex | Vertex | 
+Vertex | Vertex | 
+actionActionCatchForCustomization | mActionCatchForCustomization | Ctrl+M
+actionAdd | Add | 
+actionDelete | Delete | 
+actionExport | &Export | 
+actionImport | &Import | 
+actionZoomTo | Zoom to | 
+action_help | Help | 
+action_run | MetaSearch | 
+mActionAbout | About | 
+mActionAddAfsLayer | Add Ar&cGIS REST Server Layer… | 
+mActionAddAllToOverview | Show All in Overview | 
+mActionAddDelimitedText | Add Delimited Text Layer… | Ctrl+Shift+T
+mActionAddFeature | Add Polygon Feature | Ctrl+.
+mActionAddGpsLayer | Add GPX Layer... | 
+mActionAddHanaLayer | Add SAP HANA Spatial Layer… | 
+mActionAddLayerDefinition | Add from Layer Definition File… | 
+mActionAddLayerSeparator | More Add Layer actions here | 
+mActionAddLayers | Add Layers | 
+mActionAddLayers | Add Layers | 
+mActionAddMeshLayer | Add Mesh Layer... | 
+mActionAddMssqlLayer | Add MS SQL Server Layer… | 
+mActionAddOgrLayer | Add Vector Layer… | Ctrl+Shift+V
+mActionAddOracleLayer | Add Oracle Spatial Layer… | Ctrl+Shift+O
+mActionAddPart | Add Part | 
+mActionAddPgLayer | Add PostgreSQL Layer… | Ctrl+Shift+D
+mActionAddPointCloudLayer | Add Point Cloud Layer... | 
+mActionAddRasterLayer | Add Raster Layer… | Ctrl+Shift+R
+mActionAddRing | Add Ring | 
+mActionAddSpatiaLiteLayer | Add SpatiaLite Layer… | Ctrl+Shift+L
+mActionAddStacLayer | Add Layer from STAC Catalog… | 
+mActionAddToOverview | Show in Overview | 
+mActionAddVectorTileLayer | Add Vector Tile Layer… | 
+mActionAddVirtualLayer | Add/Edit Virtual Layer… | 
+mActionAddWcsLayer | Add WCS Layer… | 
+mActionAddWfsLayer | Add WFS / OGC API - Features Layer… | 
+mActionAddWmsLayer | Add WMS/WMTS Layer… | Ctrl+Shift+W
+mActionAddXyzLayer | Add XYZ Layer… | 
+mActionAllEdits | Current Edits | 
+mActionCancelAllEdits | Cancel for All Layers | 
+mActionCancelEdits | Cancel for Selected Layer(s) | 
+mActionChamferFillet | Add Chamfer / Fillet | 
+mActionChangeLabelProperties | Change Label | 
+mActionCheckQgisVersion | Check QGIS Version | 
+mActionClear | Clear | 
+mActionClear | Clear | 
+mActionClear | Clear | 
+mActionCloseProject | Close | 
+mActionCollapse | Collapse All | 
+mActionCollapse | Collapse All | 
+mActionConfigureShortcuts | Keyboard Shortcuts… | 
+mActionCopyFeatures | Copy Features | 
+mActionCopyLayer | Copy Layer | 
+mActionCopyStyle | Copy Style | 
+mActionCreateAnnotationLayer | New Annotation Layer | 
+mActionCustomProjection | Custom Projections… | 
+mActionCustomization | Interface Customization… | 
+mActionCutFeatures | Cut Features | 
+mActionDataSourceManager | &Data Source Manager | Ctrl+L
+mActionDecorationCopyright | &Copyright Label… | 
+mActionDecorationGrid | &Grid… | 
+mActionDecorationImage | &Image… | 
+mActionDecorationLayoutExtent | &Layout Extents… | 
+mActionDecorationNorthArrow | &North Arrow… | 
+mActionDecorationScaleBar | &Scale Bar… | 
+mActionDecorationTitle | &Title Label… | 
+mActionDecreaseBrightness | Decrease Brightness | 
+mActionDecreaseContrast | Decrease Contrast | 
+mActionDecreaseGamma | Decrease Gamma | 
+mActionDelaunayTriangulation | Delaunay Triangulation with Selected Vertices | 
+mActionDeletePart | Delete Part | 
+mActionDeleteRing | Delete Ring | 
+mActionDeleteSelected | Delete Selected | 
+mActionDeselectActiveLayer | Deselect Features from the Current Active Layer | Ctrl+Shift+A
+mActionDeselectAll | Deselect Features from All Layers | Ctrl+Alt+A
+mActionDiagramProperties | Diagram Options | 
+mActionDigitizeShape | Digitize Shape | 
+mActionDigitizeWithBezier | Digitize with Bézier Curve | 
+mActionDigitizeWithCurve | Digitize with Curve | Ctrl+Shift+G
+mActionDigitizeWithNurbs | Digitize with NURBS Curve | 
+mActionDigitizeWithSegment | Digitize with Segment | 
+mActionDigitizing | Digitize Mesh Elements | 
+mActionDonate | Donate to QGIS | 
+mActionDraw | Refresh | F5
+mActionDuplicateLayer | Duplicate Layer(s) | 
+mActionDwgImport | Import Layers from DWG/DXF… | 
+mActionDxfExport | Export Project to DXF… | 
+mActionEditFeaturesInPlace | Edit Features In-Place | 
+mActionElevationController | Elevation Controller | 
+mActionElevationProfile | New Elevation Profile | Ctrl+Alt+E
+mActionEmbedLayers | Embed Layers and Groups… | 
+mActionExit | Exit QGIS | Ctrl+Q
+mActionFacesRefinement | Refine Current Face | 
+mActionFeatureAction | Feature Action | 
+mActionFeatureArray | Copy Features in an Array | 
+mActionFillRing | Fill Ring | 
+mActionForceByLines | Force by Selected Geometries | 
+mActionFormAnnotation | Form Annotation | 
+mActionFullCumulativeCutStretch | Full Dataset Cumulative Cut Stretch | 
+mActionFullHistogramStretch | Full Histogram Stretch | 
+mActionGetInvolved | Get Involved | 
+mActionHelpAPI | C++ API Documentation | 
+mActionHelpContents | Help Contents | F1
+mActionHelpPyQgisAPI | PyQGIS API Documentation | 
+mActionHideAllLayers | Hide All Layers | Ctrl+Shift+H
+mActionHideDeselectedLayers | Hide Deselected Layers | 
+mActionHideSelectedLayers | Hide Selected Layers | 
+mActionHtmlAnnotation | HTML Annotation | 
+mActionIdentify | Identify Features | Ctrl+Shift+I
+mActionIncreaseBrightness | Increase Brightness | 
+mActionIncreaseContrast | Increase Contrast | 
+mActionIncreaseGamma | Increase Gamma | 
+mActionInvertSelection | Invert Feature Selection | 
+mActionLabeling | Labeling | 
+mActionLayerProperties | Layer &Properties… | 
+mActionLayerSaveAs | &Save As… | 
+mActionLayerSubsetString | Filter… | Ctrl+F
+mActionLineAnnotation | Create Line Annotation | 
+mActionLocalCumulativeCutStretch | Local Cumulative Cut Stretch | 
+mActionLocalHistogramStretch | Local Histogram Stretch | 
+mActionManage3DMapViews | Manage 3D Map Views… | 
+mActionManageElevationProfiles | Manage Elevation Profiles… | 
+mActionManagePlugins | Manage and Install Plugins… | 
+mActionMapTips | Show Map Tips | 
+mActionMarkerAnnotation | Create Marker Annotation | 
+mActionMeasure | Measure Line | Ctrl+Shift+M
+mActionMeasureAngle | Measure Angle | 
+mActionMeasureArea | Measure Area | Ctrl+Shift+J
+mActionMeasureBearing | Measure Bearing | 
+mActionMergeFeatureAttributes | Merge Attributes of Selected Features | 
+mActionMergeFeatures | Merge Selected Features | 
+mActionModelDesigner | &Model Designer… | Ctrl+Alt+G
+mActionModifyAnnotation | Modify Annotations | 
+mActionMoveFeature | Move Feature(s) | 
+mActionMoveFeatureCopy | Copy and Move Feature(s) | 
+mActionMoveLabel | Move Label, Diagram or Callout | 
+mActionMultiEditAttributes | Modify Attributes of Selected Features | 
+mActionNeedSupport | Need Commercial Support? | 
+mActionNew3DMapCanvas | New &3D Map View | Ctrl+Alt+M
+mActionNew3DMapCanvasGlobe | New 3D &Globe View | 
+mActionNewBlankProject | New Blank Project | 
+mActionNewBookmark | New Spatial Bookmark… | Ctrl+B
+mActionNewGeoPackageLayer | New GeoPackage Layer… | Ctrl+Shift+N
+mActionNewGpxLayer | New GPX Layer… | 
+mActionNewMapCanvas | New &Map View | Ctrl+M
+mActionNewMemoryLayer | New Temporary Scratch Layer… | 
+mActionNewMeshLayer | New Mesh Layer… | 
+mActionNewPrintLayout | New &Print Layout… | Ctrl+P
+mActionNewProfile | New Profile… | 
+mActionNewProject | &New | Ctrl+N
+mActionNewReport | New &Report… | 
+mActionNewSpatiaLiteLayer | New SpatiaLite Layer… | 
+mActionNewVectorLayer | New Shapefile Layer… | 
+mActionNewVirtualLayer | New Virtual Layer… | 
+mActionOffsetCurve | Offset Curve | 
+mActionOffsetPointSymbol | Offset Point Symbol | 
+mActionOpenActiveProfileFolder | Open Active Profile Folder | 
+mActionOpenFieldCalc | Open Field Calculator… | 
+mActionOpenInBrowser | Open in Web Browser | 
+mActionOpenProject | &Open… | Ctrl+O
+mActionOpenTable | Open &Attribute Table | F6
+mActionOpenTableEdited | Open Attribute Table (Edited and New Features) | 
+mActionOpenTableSelected | Open Attribute Table (Selected Features) | Shift+F6
+mActionOpenTableVisible | Open Attribute Table (Visible Features) | Ctrl+F6
+mActionOptions | &Options… | 
+mActionPan | Pan Map | 
+mActionPanToSelected | Pan Map to Selection | 
+mActionPasteAsNewMemoryVector | Temporary Scratch Layer… | Ctrl+Alt+V
+mActionPasteAsNewVector | New Vector Layer… | 
+mActionPasteFeatures | Paste Features | 
+mActionPasteLayer | Paste Layer/Group | 
+mActionPasteStyle | Paste Style | 
+mActionPictureAnnotation | Create Picture Annotation | 
+mActionPinLabels | Pin/Unpin Labels and Diagrams | 
+mActionPolygonAnnotation | Create Polygon Annotation | 
+mActionPreviewDeuteranope | Simulate Deuteranopia Color Blindness (No Green) | 
+mActionPreviewModeGrayscale | Simulate Achromatopsia Color Blindness (Grayscale) | 
+mActionPreviewModeMono | Simulate Monochrome | 
+mActionPreviewModeOff | Normal | 
+mActionPreviewProtanope | Simulate Protanopia Color Blindness (No Red) | 
+mActionPreviewTritanope | Simulate Tritanopia Color Blindness (No Blue) | 
+mActionProfile_default | default | 
+mActionProjectProperties | &Properties… | Ctrl+Shift+P
+mActionPropertiesWidget | Show Properties | 
+mActionPropertiesWidget | Show Properties | 
+mActionPyQgis | PyQGIS API Documentation | 
+mActionQgisHomePage | QGIS Home Page | Ctrl+H
+mActionQt | Qt API Documentation | 
+mActionQueryHistory | Query History… | 
+mActionRecord | Record Log | 
+mActionRecord | Record Log | 
+mActionRecord | Record Log | 
+mActionRedo | &Redo | Ctrl+Shift+Z
+mActionRefresh | Refresh | 
+mActionRefresh | Refresh | 
+mActionReindexMesh | Reindex Faces and Vertices | 
+mActionRemoveAllFromOverview | Hide All from Overview | 
+mActionRemoveFaces | Remove Current Face | 
+mActionRemoveLayer | Remove Layer/Group | Ctrl+D
+mActionReportaBug | Report an Issue | 
+mActionReselect | Reselect Features | 
+mActionReshapeFeatures | Reshape Features | 
+mActionReverseLine | Reverse line | 
+mActionRevertProject | Revert… | 
+mActionRollbackAllEdits | Rollback for All Layers | 
+mActionRollbackEdits | Rollback for Selected Layer(s) | 
+mActionRotateFeature | Rotate Feature(s) | 
+mActionRotateLabel | Rotate Label | 
+mActionRotatePointSymbols | Rotate Point Symbols | 
+mActionSaveAllEdits | Save for All Layers | 
+mActionSaveEdits | Save for Selected Layer(s) | 
+mActionSaveLayerDefinition | Save As Layer Definition File… | 
+mActionSaveLayerEdits | Save Layer Edits | 
+mActionSaveLog | Save Log… | 
+mActionSaveLog | Save Log… | 
+mActionSaveLog | Save Log… | 
+mActionSaveMapAsImage | Export Map to &Image… | 
+mActionSaveMapAsPdf | Export Map to &PDF… | 
+mActionSaveProject | &Save | Ctrl+S
+mActionSaveProjectAs | Save &As… | Ctrl+Shift+S
+mActionScaleFeature | Scale Feature(s) | 
+mActionSelectAll | Select All Features | 
+mActionSelectAllVertices | Select All Vertices | 
+mActionSelectAnnotation | Select Annotations | 
+mActionSelectByExpression | Select Features by Expression… | Ctrl+F3
+mActionSelectByForm | Select Features by Value… | F3
+mActionSelectFeatures | Select Feature(s) | 
+mActionSelectFreehand | Select Features by Freehand | 
+mActionSelectIsolatedVertices | Select Isolated Vertices | 
+mActionSelectPolygon | Select Features by Polygon | 
+mActionSelectRadius | Select Features by Radius | 
+mActionSetLayerCRS | Set CRS of Layer(s) | Ctrl+Shift+C
+mActionSetLayerScaleVisibility | Set Scale Visibility of Layer(s) | 
+mActionSetProjectCRSFromLayer | Set Project CRS from Layer | 
+mActionShowAllLayers | Show All Layers | Ctrl+Shift+U
+mActionShowBookmarkManager | Show Spatial Bookmark Manager | 
+mActionShowBookmarks | Show Spatial Bookmarks | Ctrl+Shift+B
+mActionShowCached | Show Replies Served from Cache | 
+mActionShowFilter | Filter Browser | 
+mActionShowFilter | Filter Browser | 
+mActionShowGeoreferencer | Georeferencer… | 
+mActionShowHideLabels | Show/Hide Labels and Diagrams | 
+mActionShowLayoutManager | Layout Manager… | 
+mActionShowMeshCalculator | Mesh Calculator… | 
+mActionShowPinnedLabels | Highlight Pinned Labels, Diagrams and Callouts | 
+mActionShowProcessingToolbox | &Toolbox | Ctrl+Alt+T
+mActionShowPythonDialog | Python Console | Ctrl+Alt+P
+mActionShowRasterCalculator | Raster Calculator… | 
+mActionShowSelectedLayers | Show Selected Layers | 
+mActionShowSuccessful | Show Successful Requests | 
+mActionShowSuccessful | Show Successful Requests | 
+mActionShowTimeouts | Show Timeouts | 
+mActionShowTimeouts | Show Timeouts | 
+mActionShowUnplacedLabels | Show Unplaced Labels | 
+mActionSimplifyFeature | Simplify Feature | 
+mActionSnappingOptions | &Snapping Options… | 
+mActionSplitFaces | Split Current Face | 
+mActionSplitFeatures | Split Features | 
+mActionSplitParts | Split Parts | 
+mActionSponsors | QGIS Sustaining Members | 
+mActionStatisticalSummary | Statistical Summary | 
+mActionStreamDigitize | Stream Digitizing | R
+mActionStyleManager | Style Manager… | 
+mActionTemporalController | Temporal Controller | 
+mActionTextAnnotationalongLine | Create Text Annotation along Line | 
+mActionTextAnnotationatPoint | Create Text Annotation at Point | 
+mActionTextAnnotationinRectangle | Create Text Annotation in Rectangle | 
+mActionToggleAdvancedDigitizeToolBar | Advanced Digitizing Toolbar | 
+mActionToggleAnnotationsToolBar | Annotations Toolbar | 
+mActionToggleAttributesToolBar | Attributes Toolbar | 
+mActionToggleDataSourceManagerToolBar | Data Source Manager Toolbar | 
+mActionToggleDatabaseToolBar | Database Toolbar | 
+mActionToggleDigitizeToolBar | Digitizing Toolbar | 
+mActionToggleEditing | Toggle &Editing | 
+mActionToggleFileToolBar | Project Toolbar | 
+mActionToggleFullScreen | Toggle Full Scr&een Mode | F11
+mActionToggleHelpToolBar | Help Toolbar | 
+mActionToggleLabelToolBar | Label Toolbar | 
+mActionToggleLayerToolBar | Manage Layers Toolbar | 
+mActionToggleMapNavToolBar | Map Navigation Toolbar | 
+mActionToggleMapOnly | Toggle Map Only | Ctrl+Shift+Tab
+mActionToggleMeshToolBar | Mesh Digitizing Toolbar | 
+mActionTogglePanelsVisibility | Toggle Panel &Visibility | Ctrl+Tab
+mActionTogglePluginToolBar | Plugins Toolbar | 
+mActionToggleRasterToolBar | Raster Toolbar | 
+mActionToggleSelectedLayers | Toggle Selected Layers | 
+mActionToggleSelectedLayersIndependently | Toggle Selected Layers Independently | 
+mActionToggleSelectionToolBar | Selection Toolbar | 
+mActionToggleShapeDigitizeToolBar | Shape Digitizing Toolbar | 
+mActionToggleSnappingToolBar | Snapping Toolbar | 
+mActionToggleVectorToolBar | Vector Toolbar | 
+mActionToggleWebToolBar | Web Toolbar | 
+mActionTransformCoordinates | Transform Vertices Coordinates | 
+mActionTrimExtendFeature | Trim/Extend Feature | 
+mActionUndo | &Undo | Ctrl+Z
+mActionVertexTool | &Vertex Tool (All Layers) | 
+mActionVertexToolActiveLayer | &Vertex Tool (Current Layer) | 
+mActionZoomActualSize | Zoom to Native Resolution (100%) | 
+mActionZoomFullExtent | Zoom &Full | Ctrl+Shift+F
+mActionZoomIn | Zoom In | Ctrl+Alt++
+mActionZoomLast | Zoom Last | 
+mActionZoomNext | Zoom Next | 
+mActionZoomOut | Zoom Out | Ctrl+Alt+-
+mActionZoomToLayer | Zoom to &Layer | 
+mActionZoomToLayers | Zoom to &Layer(s) | 
+mActionZoomToSelected | Zoom to &Selection | Ctrl+J
+mActiveLayerAction | Active Layer | 
+mActiveLayerAction | Active Layer | 
+mAddTrackVertexAction | Add Track Vertex | 
+mAdvancedModeAction | Advanced Configuration | 
+mAdvancedModeAction | Advanced Configuration | 
+mAllLayersAction | All Layers | 
+mAllLayersAction | All Layers | 
+mAllowIntersectionsAction | Allow Overlap | 
+mAllowIntersectionsAction | Allow Overlap | 
+mAvoidIntersectionsCurrentLayerAction | Avoid Overlap on Active Layer | 
+mAvoidIntersectionsCurrentLayerAction | Avoid Overlap on Active Layer | 
+mAvoidIntersectionsLayersAction | Follow Advanced Configuration | 
+mAvoidIntersectionsLayersAction | Follow Advanced Configuration | 
+mConnectAction | Connect GPS | 
+mConstructionAction | Construction | 
+mCreateFeatureAction | Create Polygon Feature from Track | 
+mFloaterAction | Floater settings | 
+mMainAnnotationLayerProperties | Main Annotation Layer Properties… | 
+mProcessingHistoryAction | &History… | Ctrl+Alt+H
+mRecenterAction | Recenter | 
+mResetFeatureAction | Reset Track | 
+mShowInfoAction | Information | 
+openDialogAction | Open Snapping Options… | 
+optionsAction | Options | 
+resultsViewer | &Results Viewer | Ctrl+Alt+R

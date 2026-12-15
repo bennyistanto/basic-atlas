@@ -1,0 +1,17 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    folder
+ok    zoom
+ok    categorized
+ok    canvas_09_status
+ok    graduated_kepadatan_EqualInterval
+ok    canvas_09_equal
+ok    graduated_kepadatan_Quantile
+ok    canvas_09_quantile
+ok    graduated_kepadatan_Jenks
+ok    canvas_09_jenks
+ok    symbology
+ok    graduated_pop_jml_Quantile
+ok    canvas_09_counts
+ok    graduated_kepadatan_Quantile
+ok    write_notes
