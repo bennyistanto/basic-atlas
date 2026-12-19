@@ -1,5 +1,10 @@
 # QGIS Basics: Mapping a Kabupaten
 
+<!-- working-repo -->
+> This is the working repository. The published version is rendered at <https://osgeo.id/basic-atlas/en/> from the
+> source at <https://github.com/osgeoid/basic-atlas>, where issues and pull requests go.
+<!-- /working-repo -->
+
 A tutorial by [OSGeo Indonesia](https://osgeo.id/): a complete first course in GIS with QGIS. The reader starts with
 an empty computer and ends with an atlas of **Kabupaten Sleman** (D.I. Yogyakarta), one page for each kecamatan.
 Everything is done in the QGIS window, without plugins and without programming. Bahasa Indonesia:

@@ -1,5 +1,10 @@
 # Dasar QGIS: Memetakan Kabupaten
 
+<!-- working-repo -->
+> Ini adalah repositori kerja. Versi terbitnya dirender di <https://osgeo.id/basic-atlas/id/> dari sumber di
+> <https://github.com/osgeoid/basic-atlas>, tempat issue dan pull request diajukan.
+<!-- /working-repo -->
+
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/): kursus pertama SIG yang lengkap dengan QGIS. Pembaca mulai dari
 komputer yang kosong dan berakhir dengan atlas **Kabupaten Sleman** (D.I. Yogyakarta), satu halaman untuk setiap
 kecamatan. Semua dikerjakan di jendela QGIS, tanpa plugin dan tanpa pemrograman. English: [README.md](README.md).
